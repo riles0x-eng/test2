@@ -1,0 +1,13 @@
+# blindguard-test-vuln
+
+This repository is intentionally vulnerable and is meant ONLY for testing security scanners (e.g., BlindGuard).
+
+Run:
+  go run ./cmd/server
+
+Endpoints (intentionally unsafe):
+- GET  /exec?cmd=...
+- GET  /user?name=...
+- GET  /fetch?url=...
+- GET  /read?path=...
+- POST /login  {"name":"alice","password":"alice"}
